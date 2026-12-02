@@ -100,7 +100,7 @@ A Complete 8-Month Learning Journey Combining IoT, PLC (CODESYS), .NET Core APIs
 
 ## 📝 License
 
-Licensed under the **MIT License** — feel free to use, modify, and build upon this project.
+Licensed under the [**MIT License**](./LICENSE) — feel free to use, modify, and build upon this project.
 
 ---
 
